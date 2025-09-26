@@ -1,0 +1,3 @@
+Primeramente se realiza un array, como tal un diccionario de cifrado se define un mapa de sustitución fija
+donde cada letra A-Z se reemplaza por un codigo numerico+letra, donde idea pricipal es que siempre se 
+sustituyen en pares  si A va con 1B, entonces B va con 1A.
